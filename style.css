@@ -1,0 +1,35 @@
+body {
+background-image: url('background.jpg');
+background-size: cover;
+font-family: 'Poppins', sans-serif;
+
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+}
+H1{
+   text-align: center;
+   
+}
+.container {
+  display: flex;
+  gap: 30px;
+   max-width: 1200px;
+    margin: auto;
+}
+
+.left,
+.middle,
+.right {
+  flex: 1;
+  padding: 25px;
+background: #FFF5F7;border-radius: 15px;
+}
+.left img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
